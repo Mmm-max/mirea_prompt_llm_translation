@@ -1,0 +1,48 @@
+﻿term_en,term_ru,term_type,rule_comment,appears_in
+Promise,Promise,API / JS object,Имя встроенного объекта JavaScript не переводить; в тексте использовать 'объект Promise'. Не переводить как 'обещание'.,JS_WEB_001
+object,объект,technical term,"Обычный термин; если рядом API-имя, переводить как 'объект X'.",JS_WEB_001
+asynchronous operation,асинхронная операция,technical phrase,Устойчивый термин JS-документации.,JS_WEB_001
+resulting value,результирующее значение,technical phrase,"Можно также 'итоговое значение', но в эксперименте фиксируем один вариант.",JS_WEB_001
+fetch(),fetch(),API / method,Имя метода не переводить и не изменять регистр/скобки.,JS_WEB_002
+method,метод,technical term,Единообразно переводить как 'метод'.,JS_WEB_002; JS_WEB_003; JS_WEB_005; JS_WEB_006; JS_WEB_009; JS_WEB_011
+resource,ресурс,technical term,Не переводить как 'средство' в контексте Web API.,JS_WEB_002
+network,сеть,technical term,В выражении 'from the network' — 'из сети'.,JS_WEB_002
+addEventListener(),addEventListener(),API / method,Имя метода не переводить и не изменять.,JS_WEB_003
+function,функция,technical term,Единообразно переводить как 'функция'.,JS_WEB_003; JS_WEB_006; JS_WEB_011
+event,событие,technical term,В DOM-контексте — 'событие'.,JS_WEB_003
+target,целевой объект,technical term,В контексте событий DOM target лучше передавать как 'целевой объект'.,JS_WEB_003
+async function,асинхронная функция,technical phrase,Ключевое слово async в коде не переводить; описание переводить как 'асинхронная функция'.,JS_WEB_004
+declaration,объявление,technical term,В контексте языка программирования — 'объявление'.,JS_WEB_004
+binding,привязка,technical term,"В JS-документации binding — 'привязка', не 'связывание' для единообразия эксперимента.",JS_WEB_004
+name,имя,technical term,В контексте идентификатора функции — 'имя'.,JS_WEB_004
+querySelector(),querySelector(),API / method,Имя метода не переводить и не изменять.,JS_WEB_005
+Element,Element,API / interface,"Имя интерфейса/API сохранить; если речь о generic element, переводить как 'элемент'.",JS_WEB_005
+document,документ,technical term,Обычный термин; API-объект Document отдельно сохранять как Document.,JS_WEB_005; JS_WEB_007
+CSS selector,CSS-селектор,technical phrase,Сохранять CSS латиницей; использовать дефис.,JS_WEB_005
+map(),map(),API / method,Имя метода массива не переводить и не изменять.,JS_WEB_006
+array,массив,technical term,Единообразно переводить как 'массив'.,JS_WEB_006
+provided function,переданная функция,technical phrase,"Более естественно для JS: функция, переданная методу.",JS_WEB_006
+result,результат,technical term,Для plural results — 'результаты'.,JS_WEB_006
+localStorage,localStorage,API / property,Имя свойства Web Storage API не переводить.,JS_WEB_007
+property,свойство,technical term,Единообразно переводить как 'свойство'.,JS_WEB_007
+Storage object,объект Storage,API / object,Storage как API-имя сохранить.,JS_WEB_007
+Document origin,источник документа,technical phrase,"origin в Web-контексте — 'источник', не 'оригинал'.",JS_WEB_007
+JSON.parse(),JSON.parse(),API / static method,Имя метода не переводить и не изменять.,JS_WEB_008
+static method,статический метод,technical phrase,Единообразный термин ООП/API-документации.,JS_WEB_008
+JSON string,строка JSON,technical phrase,JSON сохранить латиницей.,JS_WEB_008
+JavaScript value,значение JavaScript,technical phrase,JavaScript сохранить латиницей.,JS_WEB_008
+json(),json(),API / method,Имя метода не переводить и не изменять; важно не путать с JSON как форматом.,JS_WEB_009
+Response stream,поток объекта Response,API / phrase,Response как API-объект сохранить.,JS_WEB_009
+completion,завершение,technical term,В выражении 'reads it to completion' — 'считывает его до завершения'.,JS_WEB_009
+URLSearchParams,URLSearchParams,API / interface,Имя интерфейса не переводить.,JS_WEB_010
+interface,интерфейс,technical term,Единообразно переводить как 'интерфейс'.,JS_WEB_010; JS_WEB_012
+utility methods,служебные методы,technical phrase,Не 'утилитарные' для более естественного стиля документации.,JS_WEB_010
+query string,строка запроса,technical phrase,Устойчивый термин Web-разработки.,JS_WEB_010
+URL,URL,technical term,Сохранять аббревиатуру латиницей.,JS_WEB_010
+setTimeout(),setTimeout(),API / method,Имя метода не переводить и не изменять.,JS_WEB_011
+timer,таймер,technical term,Единообразно переводить как 'таймер'.,JS_WEB_011
+expires,истекает,technical term,В контексте timer expires: 'когда время таймера истекает'.,JS_WEB_011
+AbortController,AbortController,API / interface,Имя интерфейса не переводить.,JS_WEB_012
+controller object,объект-контроллер,technical phrase,"Сохранить смысл объекта, управляющего отменой/прерыванием.",JS_WEB_012
+abort,прерывать,technical term,В контексте Web requests: 'прерывать веб-запросы'.,JS_WEB_012
+Web requests,веб-запросы,technical phrase,Использовать через дефис: веб-запросы.,JS_WEB_012
