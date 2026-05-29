@@ -1,0 +1,10 @@
+prompt_id,text_id,source_text,total_mean,votes,rank_type
+1,JS_WEB_012,The AbortController interface represents a controller object that allows you to abort one or more Web requests.,4.6,5,best
+1,JS_WEB_002,The fetch() method starts the process of fetching a resource from the network.,4.5600000000000005,5,best
+1,JS_WEB_005,The querySelector() method returns the first Element within the document that matches the specified CSS selector.,4.5600000000000005,5,best
+2,JS_WEB_005,The querySelector() method returns the first Element within the document that matches the specified CSS selector.,4.76,5,best
+2,JS_WEB_009,The json() method takes a Response stream and reads it to completion.,4.6,5,best
+2,JS_WEB_002,The fetch() method starts the process of fetching a resource from the network.,4.5600000000000005,5,best
+3,JS_WEB_005,The querySelector() method returns the first Element within the document that matches the specified CSS selector.,4.720000000000001,5,best
+3,JS_WEB_006,The map() method creates a new array populated with the results of calling a provided function.,4.64,5,best
+3,JS_WEB_012,The AbortController interface represents a controller object that allows you to abort one or more Web requests.,4.64,5,best

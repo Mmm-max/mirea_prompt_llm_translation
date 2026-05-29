@@ -1,0 +1,25 @@
+prompt_id,total,user_prompt
+1,4.109999999999999,Translate the following English programming documentation into Russian. Output only the translation.
+3,4.05,"Translate the following English programming documentation into Russian.
+
+Rules:
+1. Preserve Markdown structure.
+2. Preserve code blocks, inline code, API names, method names, class names, file names, URLs, and command-line snippets exactly.
+3. Translate natural-language prose only.
+4. Follow the glossary when a listed term appears in the source text.
+5. For terms with mode=force, use the specified Russian equivalent consistently.
+6. For terms with mode=suggest, prefer the specified Russian equivalent unless the context clearly requires a more natural Russian variant.
+7. If a glossary entry says to preserve a term exactly, do not translate, inflect, or alter it.
+8. Do not add explanations.
+9. Do not omit information.
+10. Output only the translation."
+2,3.9899999999999998,"Translate the following English programming documentation into Russian.
+
+Rules:
+1. Preserve Markdown structure.
+2. Preserve code blocks, inline code, API names, method names, class names, file names, URLs, and command-line snippets exactly.
+3. Translate natural-language prose only.
+4. Do not add explanations.
+5. Do not omit information.
+6. Use clear Russian technical documentation style.
+7. Output only the translation."

@@ -1,0 +1,10 @@
+prompt_id,text_id,source_text,total_mean,votes,rank_type
+1,JS_WEB_006,The map() method creates a new array populated with the results of calling a provided function.,3.6,5,worst
+1,JS_WEB_007,The localStorage property allows access to a Storage object for the Document's origin.,3.4799999999999995,5,worst
+1,JS_WEB_001,The Promise object represents the eventual completion or failure of an asynchronous operation and its resulting value.,2.64,5,worst
+2,JS_WEB_004,The async function declaration creates a binding of a new async function to a given name.,3.0,5,worst
+2,JS_WEB_001,The Promise object represents the eventual completion or failure of an asynchronous operation and its resulting value.,2.7600000000000002,5,worst
+2,JS_WEB_007,The localStorage property allows access to a Storage object for the Document's origin.,2.2800000000000002,5,worst
+3,JS_WEB_007,The localStorage property allows access to a Storage object for the Document's origin.,3.12,5,worst
+3,JS_WEB_008,The JSON.parse() static method parses a JSON string and constructs the JavaScript value described by the string.,2.88,5,worst
+3,JS_WEB_001,The Promise object represents the eventual completion or failure of an asynchronous operation and its resulting value.,2.32,5,worst
